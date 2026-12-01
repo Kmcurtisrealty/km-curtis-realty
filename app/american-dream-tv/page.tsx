@@ -36,6 +36,18 @@ export default function AmericanDreamTVPage() {
 
       <section className="bg-shell py-20">
         <Container className="max-w-4xl">
+          <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-marsh">Latest Episode</p>
+          <h2 className="mb-6 font-display text-2xl text-ink">Welcome to South County</h2>
+          <YouTubeEmbed
+            videoId="OdHu6CX1WqY"
+            title="American Dream TV — Welcome to South County"
+            thumbnailSrc="/images/brand/adtv-episode-2-thumbnail.jpg"
+          />
+        </Container>
+      </section>
+
+      <section className="bg-bg-alt py-20">
+        <Container className="max-w-4xl">
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-marsh">Episode 1</p>
           <h2 className="mb-6 font-display text-2xl text-ink">Annapolis Sails</h2>
           <YouTubeEmbed
@@ -44,14 +56,6 @@ export default function AmericanDreamTVPage() {
             thumbnailSrc="/images/brand/adtv-episode-1-thumbnail.jpg"
           />
           <p className="mt-4 text-sm text-ink/60">Featuring SailTime Annapolis and Framed to Finish.</p>
-        </Container>
-      </section>
-
-      <section className="bg-bg-alt py-20">
-        <Container className="max-w-4xl">
-          <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-marsh">Latest Episode</p>
-          <h2 className="mb-6 font-display text-2xl text-ink">Welcome to South County</h2>
-          <YouTubeEmbed videoId="OdHu6CX1WqY" title="American Dream TV — Welcome to South County" />
         </Container>
       </section>
 
