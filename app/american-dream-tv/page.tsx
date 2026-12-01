@@ -36,7 +36,7 @@ export default function AmericanDreamTVPage() {
 
       <section className="bg-shell py-20">
         <Container className="max-w-4xl">
-          <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-marsh">Latest Episode</p>
+          <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-marsh">Episode 1</p>
           <h2 className="mb-6 font-display text-2xl text-ink">Annapolis Sails</h2>
           <YouTubeEmbed
             videoId="cSpMDEqz_H4"
@@ -48,6 +48,14 @@ export default function AmericanDreamTVPage() {
       </section>
 
       <section className="bg-bg-alt py-20">
+        <Container className="max-w-4xl">
+          <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-marsh">Latest Episode</p>
+          <h2 className="mb-6 font-display text-2xl text-ink">Welcome to South County</h2>
+          <YouTubeEmbed videoId="OdHu6CX1WqY" title="American Dream TV — Welcome to South County" />
+        </Container>
+      </section>
+
+      <section className="bg-shell py-20">
         <Container className="max-w-4xl">
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-marsh">Intro</p>
           <YouTubeEmbed videoId="B1ExEUSZ-QY" title="American Dream TV — Krissy Curtis Intro Promo" />
