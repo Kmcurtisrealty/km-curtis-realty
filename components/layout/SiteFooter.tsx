@@ -25,13 +25,23 @@ export function SiteFooter() {
               <Image src="/images/brand/km-logo-white.png" alt="KM Curtis Realty" width={44} height={44} />
               <span className="font-display text-lg">Krissy Curtis Realty</span>
             </Link>
-            <div className="mt-4 inline-flex rounded-card bg-shell p-3">
-              <Image
-                src="/images/brand/luxury-home-marketing-member.png"
-                alt="Institute for Luxury Home Marketing Member"
-                width={80}
-                height={81}
-              />
+            <div className="mt-4 flex items-center gap-3">
+              <div className="inline-flex rounded-card bg-shell p-3">
+                <Image
+                  src="/images/brand/luxury-home-marketing-member.png"
+                  alt="Institute for Luxury Home Marketing Member"
+                  width={80}
+                  height={81}
+                />
+              </div>
+              <div className="inline-flex rounded-card bg-shell p-3">
+                <Image
+                  src="/images/brand/clhms-badge.png"
+                  alt="Certified Luxury Home Marketing Specialist"
+                  width={80}
+                  height={80}
+                />
+              </div>
             </div>
             <div className="mt-6 flex items-center gap-4">
               {SOCIAL_LINKS.map(({ label, href, Icon }) => (

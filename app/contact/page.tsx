@@ -16,6 +16,8 @@ export default function ContactPage() {
         <div>
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-marsh">Get in Touch</p>
           <h1 className="text-display-lg font-display text-ink">Let&rsquo;s Connect</h1>
+          <p className="mt-4 text-base font-medium text-ink">Krissy Curtis</p>
+          <p className="italic text-sm text-ink/60">Certified Luxury Home Marketing Specialist</p>
           <p className="mt-6 max-w-md text-base leading-relaxed text-ink/70">
             Whether you&rsquo;re buying, selling, or just starting to explore Annapolis and the
             Chesapeake Bay, tell us a bit about what you&rsquo;re looking for and we&rsquo;ll be
