@@ -30,6 +30,7 @@ export default function AboutPage() {
           <div className="order-1 md:order-2">
             <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-marsh">About</p>
             <h1 className="text-display-lg font-display text-ink">Krissy Curtis</h1>
+            <p className="mt-2 italic text-sm text-ink/60">Certified Luxury Home Marketing Specialist</p>
             <div className="mt-6 space-y-4 text-base leading-relaxed text-ink/75">
               <p>
                 As a lifelong Anne Arundel County resident and South County waterfront specialist,
